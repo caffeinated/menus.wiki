@@ -8,6 +8,7 @@
 ##### Usage
 - [Append and Prepend](Append-and-Prepend)
 - [Icons](Icons)
+- [Meta Data](Meta Data)
 
 ---
 
