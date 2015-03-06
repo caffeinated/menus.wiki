@@ -12,7 +12,7 @@ use Illuminate\Support\ServiceProvider;
 class MenuServiceProvider extends ServiceProvider
 {
     /**
-     * Register the core menu items.
+     * Register the example menu items.
      *
      * @return void
      */
