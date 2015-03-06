@@ -20,7 +20,7 @@ navbar.twig.php
 
 		<div class="collapse navbar-collapse" id="menu-collapse">
 			<ul class="nav navbar-nav">
-				{{ include('partials.menu.items', {'items': menu_public.roots()}) }}
+				{{ include('partials.menu.items', {'items': menu_example.roots()}) }}
 			</ul>
 		</div>
 	</div>
