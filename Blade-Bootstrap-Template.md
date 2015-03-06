@@ -1,0 +1,52 @@
+The following view files will get you started with a basic Bootstrap navbar using the Blade template engine.
+
+---
+
+navbar.blade.php
+---------------
+Recommended save to `views/partials/menu`.
+
+```php
+<nav class="navbar navbar-inverse" role="navigation">
+	<div class="container">
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#menu-collapse">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+
+			<a href="#" class="navbar-brand">Caffeinated Menu</a>
+		</div>
+
+		<div class="collapse navbar-collapse" id="menu-collapse">
+			<ul class="nav navbar-nav">
+				{{ include('partials.menu.items', ['items' => menu_example.roots()]) }}
+			</ul>
+		</div>
+	</div>
+</nav>
+```
+
+items.blade.php
+--------------
+Recommended save to `views/partials/menu`.
+
+```php
+@foreach ($items as $item)
+	<li {{ ($item->hasChildren()) ? 'class="dropdown"' : null }}>
+		<a href="{{ $item->url() }}" {{ ($item->hasChildren()) ? 'class="dropdown-toggle" data-toggle="dropdown"' : null }}>
+			{!! $item->title !!} {{ ($item->hasChildren()) ? '<b class="caret"></b>' : null }}
+		</a>
+
+		@if ($item->hasChildren())
+			<ul class="dropdown-menu">
+				@foreach($item->children() as $child)				
+					<li><a href="{{ $child->url() }}">{!! $child->title !!}</a></li>
+				@endforeach
+			</ul>
+		@endif
+	</li>
+@endforeach
+```
