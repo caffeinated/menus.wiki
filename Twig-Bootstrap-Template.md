@@ -4,6 +4,8 @@ The following view files will get you started with a basic Bootstrap navbar usin
 
 navbar.twig.php
 ---------------
+Recommended save to `views/partials/menu`.
+
 ```php
 <nav class="navbar navbar-inverse" role="navigation">
 	<div class="container">
@@ -29,6 +31,8 @@ navbar.twig.php
 
 items.twig.php
 --------------
+Recommended save to `views/partials/menu`.
+
 ```php
 {% for item in items %}
 	<li {{ (item.hasChildren()) ? 'class="dropdown"' : null }}>
