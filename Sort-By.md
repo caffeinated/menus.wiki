@@ -1,3 +1,5 @@
+Basic Usage
+-----------
 Caffeinated Menus comes with similar sortBy functionality that Laravel Collections provides; it will also take into consideration any meta data you've defined on your menu items.
 
 ```php
@@ -17,6 +19,8 @@ Menu::make('example', function($menu) {
 })->sortBy('order', 'desc');
 ```
 
+Sort By Closure
+---------------
 Finally, you may also optionally specify a closure if you need to run a beefier sorting algorithm against your menu items:
 
 ```php
