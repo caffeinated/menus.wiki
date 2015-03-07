@@ -9,7 +9,7 @@ $menu->add('Dashboard', 'admin')
 ...
 ```
 
-You have a couple ways to assigning meta data to your menu items: key-value pairing as shown in the example above, or through an associative array:
+You have a couple ways to assigning meta data to your menu items; key-value pairing as shown in the example above, or through an associative array:
 
 ```php
 ...
