@@ -9,6 +9,7 @@
 - [Append and Prepend](Append-and-Prepend)
 - [Icons](Icons)
 - [Meta Data](Meta Data)
+- [Sort By](Sort By)
 
 ---
 
