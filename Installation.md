@@ -1,8 +1,10 @@
-Begin by installing the package through Composer. The best way to do this is through your terminal via Composer itself:
+Begin by installing the package through Composer. Add `caffeinated/menus` to your composer.json file:
 
 ```
-composer require caffeinated/menus
+"caffeinated/menus": "~1.0@dev"
 ```
+
+Then run `composer update` to pull the package in.
 
 Once this operation is complete, simply add both the service provider and facade classes to your project's `config/app.php` file:
 
