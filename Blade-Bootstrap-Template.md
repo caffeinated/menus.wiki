@@ -46,7 +46,7 @@ Recommended save to `views/partials/menu`.
         @if($item->hasChildren())
             <ul class="dropdown-menu">
                 @foreach($item->children() as $child)
-                    <li><a href="{{ $child->url() }}">{{ $child.title }}</a></li>
+                    <li><a href="{{ $child->url() }}">{{ $child->title }}</a></li>
                 @endforeach
             </ul>
         @endif
