@@ -12,11 +12,11 @@ use Illuminate\Support\ServiceProvider;
 class MenuServiceProvider extends ServiceProvider
 {
     /**
-     * Register the example menu items.
+     * Boot the service provider.
      *
      * @return void
      */
-    public function register()
+    public function boot()
     {
         Menu::make('example', function($menu) {
             $menu->add('Home', '/');
@@ -24,6 +24,16 @@ class MenuServiceProvider extends ServiceProvider
             $menu->add('About', 'about');
             $menu->add('Contact', 'contact');
         });
+    }
+
+    /**
+     * Register the service provider.
+     *
+     * @return void
+     */
+    public function register()
+    {
+        // 
     }
 }
 
