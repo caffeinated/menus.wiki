@@ -15,3 +15,5 @@ $menu->add('Users', 'admin/users')
 
 ...
 ```
+
+Remember to use the `{!! !!}` Blade syntax or utilize Twig's `raw` filter in order to properly render any icons you define.
