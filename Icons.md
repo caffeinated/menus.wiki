@@ -16,7 +16,7 @@ $menu->add('Users', 'admin/users')
 ...
 ```
 
-Once this is done, you can access your icon in a couple of ways.
+Once this is done, you can access your icon in a few different ways.
 
 **Prepending the icon to your item's title:**
 
