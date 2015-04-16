@@ -7,6 +7,7 @@
 
 ##### Usage
 - [Append and Prepend](Append-and-Prepend)
+- [Attributes](Attributes)
 - [Icons](Icons)
 - [Meta Data](Meta Data)
 - [Routing](Routing)
