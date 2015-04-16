@@ -38,3 +38,17 @@ Menu::make('Example', function($menu) {
         ->attribute('id', 'link-two');
 });
 ```
+
+Rendering Attributes
+--------------------
+Rendering attributes is simple within your view file. Simply echo out the item's `attributes()` method as a raw string, and you'll be good to go! Caffeinated Menus will automatically generate the correct HTML syntax.
+
+### Blade
+```html
+{!! $item.attributes() !!}
+```
+
+### Twig
+```html
+{{ item.attributes()|raw }}
+```
