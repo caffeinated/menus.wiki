@@ -6,6 +6,7 @@
 ---
 
 ##### Usage
+- [Active Link Detection](Active-Link-Detection)
 - [Append and Prepend](Append-and-Prepend)
 - [Attributes](Attributes)
 - [Icons](Icons)
