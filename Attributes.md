@@ -45,7 +45,7 @@ Rendering attributes is simple within your view file. Simply echo out the item's
 
 ### Blade
 ```html
-{!! $item.attributes() !!}
+{!! $item->attributes() !!}
 ```
 
 ### Twig
