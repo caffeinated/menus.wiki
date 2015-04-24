@@ -48,5 +48,9 @@ Recommended save to `views/partials/menu`.
 			</ul>
 		{% endif %}
 	</li>
+
+        {% if item.divider %}
+            <li class="divider"></li>
+        {% endif %}
 {% endfor %}
 ```
