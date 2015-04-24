@@ -9,6 +9,7 @@
 - [Active Link Detection](Active-Link-Detection)
 - [Append and Prepend](Append-and-Prepend)
 - [Attributes](Attributes)
+- [Dividers](Dividers)
 - [Icons](Icons)
 - [Meta Data](Meta Data)
 - [Routing](Routing)
