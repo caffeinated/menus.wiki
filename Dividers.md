@@ -7,8 +7,8 @@ Add it directly to your menu item
 $menu->add('Item Link', 'item/link')->divide();
 ```
 
-Add it separately as it's own item
-----------------------------------
+Add it separately as its own item
+---------------------------------
 
 ```php
 $menu->add('Item Link', 'item/link');
