@@ -29,7 +29,7 @@ Both methods above will achieve the same results, by adding a new divider item *
 If you are building your own menu from scratch (a Bootstrap navbar for example), you can easily check to see if an item has a divider and add it:
 
 ```html
-@if($item->divider)
+@if ($item->divider)
     <li{{ \HTML::attributes($item->divider) }}></li>
 @endif
 ```
