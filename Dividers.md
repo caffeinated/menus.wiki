@@ -30,6 +30,6 @@ If you are building your own menu from scratch (a Bootstrap navbar for example),
 
 ```html
 @if ($item->divider)
-    <li{{ \HTML::attributes($item->divider) }}></li>
+    <li {{ \HTML::attributes($item->divider) }}></li>
 @endif
 ```
