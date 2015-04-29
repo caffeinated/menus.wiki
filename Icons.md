@@ -21,17 +21,17 @@ Once this is done, you can access your icon in a few different ways.
 **Prepending the icon to your item's title:**
 
 ```php
-{!! $item.prependIcon().title !!}
+{!! $item->prependIcon()->title !!}
 ```
 
 **Appending the icon to your item's title:**
 
 ```php
-{!! $item.appendIcon().title !!}
+{!! $item->appendIcon()->title !!}
 ```
 
 **Calling the icon only:**
 
 ```php
-{!! $item.data.icon !!}
+{!! $item->data->icon !!}
 ```
