@@ -26,7 +26,7 @@ use Illuminate\Support\ServiceProvider;
 class MenuServiceProvider extends ServiceProvider
 {
 	/**
-	 * Bootstrap any menu collections.
+	 * Bootstrap your menu collections.
 	 *
 	 * @return void
 	 */
