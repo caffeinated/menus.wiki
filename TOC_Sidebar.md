@@ -5,6 +5,12 @@
 
 ---
 
+##### Getting Started
+- [Creating and adding to a menu collection](Creating-and-adding-to-a-menu-collection)
+- [Getting existing menu collections](Getting-existing-menu-collections)
+
+---
+
 ##### Usage
 - [Active Link Detection](Active-Link-Detection)
 - [Append and Prepend](Append-and-Prepend)
