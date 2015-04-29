@@ -1,6 +1,6 @@
 Assigning Meta Data
 -------------------
-Caffeinated Menus provides the means to add any number of additional meta data to your menu items. It can be anything from item order placement information to permissions required to view or access the item's link, to anything else you can think of or need. This is achievable by utilizing the `data()` method on against your menu item.
+Caffeinated Menus provides the means to add any number of additional meta data to your menu items. It can be anything from item order placement information to permissions required to view or access the item's link, to anything else you can think of or need. This is achievable by utilizing the `data()` method against your menu item.
 
 ```php
 ...
