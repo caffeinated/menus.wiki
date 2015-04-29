@@ -6,8 +6,8 @@
 ---
 
 ##### Getting Started
-- [Creating and adding to a menu collection](Creating-and-adding-to-a-menu-collection)
-- [Getting existing menu collections](Getting-existing-menu-collections)
+- [Creating Menus](Creating-Menus)
+- [Getting Menus](Getting-Menus)
 
 ---
 
