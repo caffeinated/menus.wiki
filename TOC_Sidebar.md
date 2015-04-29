@@ -10,6 +10,7 @@
 - [Append and Prepend](Append-and-Prepend)
 - [Attributes](Attributes)
 - [Dividers](Dividers)
+- [Filter](Filter)
 - [Icons](Icons)
 - [Meta Data](Meta Data)
 - [Routing](Routing)
