@@ -16,6 +16,7 @@ The above will create a new "example" menu collection, and register a new global
 
 Some of you may ask where the best place to house the code to create your menu collections. A service provider would be the ideal place, but you may opt to simply create your menus within your routes file as well if you're developing a very small application. Here's a service provider stub to get you started:
 
+**MenuServiceProvider.php**
 ```php
 <?php
 namespace App\Providers;
