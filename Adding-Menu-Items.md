@@ -1,4 +1,4 @@
-Add menu items through the `add()` method. Below you will find the simplest example:
+Add menu items through the `add()` method:
 
 ```php
 Menu::make('example', function($menu) {
