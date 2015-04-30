@@ -9,6 +9,24 @@ Menu::make('example', function($menu) {
 });
 ```
 
+Referencing Menu Items
+======================
+When a menu item is added, it'll automatically be assigned both a `slug` and `ID` that it can be referenced by in the future if the need arises. Let's look at how we can reference our menu items below!
+
+Get By Slug
+-----------
+The slug is automatically determined by the title that you assign the menu item in camel case form.
+
+```php
+...
+
+$menu->add('Home', '/');                    // Slug: home
+$menu->add('About Me', '/about');           // Slug: aboutMe
+$menu->add('A Simple Example', '/simple');  // Slug: aSimpleExample
+
+...
+```
+
 Routing
 =======
 Caffeinated Menus gives you various ways to link to your resources from your menus. Let's go over each method below.
