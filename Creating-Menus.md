@@ -5,8 +5,6 @@ Creating a new menu collection is simple. Simply use the `make()` method:
 
 Menu::make('example', function($menu) {
     // You may define and add your menu links here
-
-    $menu->add('Link 1', '/link-1');
 });
 
 ...
@@ -36,7 +34,6 @@ class MenuServiceProvider extends ServiceProvider
 	public function boot()
 	{
 		Menu::make('example', function($menu) {
-			$menu->add('Home', '/');
 			// 
 		});
 	}
