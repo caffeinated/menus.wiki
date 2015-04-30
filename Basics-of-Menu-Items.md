@@ -11,22 +11,77 @@ Menu::make('example', function($menu) {
 });
 ```
 
+When a menu item is added, it'll automatically be assigned both a `slug` and `ID` that it can be referenced by in the future if the need arises. The `slug` is determined by the title that you assign an item, in camel case form. So the above menu items would have the following slugs:
+
+| Item Title | Item Slug  |
+|------------|------------|
+| Home       | `home`     |
+| About      | `about`    |
+| Blog       | `blog`     |
+| Contact Me | `contactMe`|
+
 Referencing Menu Items
 ======================
-When a menu item is added, it'll automatically be assigned both a `slug` and `ID` that it can be referenced by in the future if the need arises. Let's look at how we can reference our menu items below!
+Let's look at how we can reference our menu items below! These methods can be used both within the context of `Menu::make()` as well as outside via `Menu::get()`.
+
+Get All Items
+-------------
+
+```php
+Menu::get('example')->all();
+
+// or
+
+$menu->all();
+```
 
 Get By Slug
 -----------
-The slug is automatically determined by the title that you assign the menu item in camel case form.
+The `get()` method has a facade of `item()` as well, to make it more readable if referencing it directly from `Menu::get()`. They both achieve the same thing.
 
 ```php
-...
+Menu::get('example')->item('contactMe');
 
-$menu->add('Home', '/');                    // Slug: home
-$menu->add('About Me', '/about');           // Slug: aboutMe
-$menu->add('A Simple Example', '/simple');  // Slug: aSimpleExample
+// or
 
-...
+$menu->item('contactMe');
+
+// or
+
+$menu->get('contactMe');
+```
+
+Get By ID
+---------
+
+```php
+Menu::get('example')->find(1);
+
+// or
+
+$menu->find(1);
+```
+
+Get the First Item
+------------------
+
+```php
+Menu::get('example')->first();
+
+// or
+
+$menu->first();
+```
+
+Get the Last Item
+-----------------
+
+```php
+Menu::get('example')->last();
+
+// or
+
+$menu->last();
 ```
 
 Routing
