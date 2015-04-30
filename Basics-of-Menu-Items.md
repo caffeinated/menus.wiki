@@ -1,3 +1,5 @@
+Adding Items to Menus
+=====================
 Add menu items through the `add()` method:
 
 ```php
