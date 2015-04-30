@@ -8,6 +8,7 @@
 ##### Getting Started
 - [Creating Menus](Creating-Menus)
 - [Getting Menus](Getting-Menus)
+- [Adding Menu Items](Adding-Menu-Items)
 
 ---
 
