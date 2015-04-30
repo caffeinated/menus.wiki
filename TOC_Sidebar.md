@@ -6,8 +6,8 @@
 ---
 
 ##### Getting Started
-- [Basics of Menus](Menus)
-- [Basics of Menu Items](Adding-Menu-Items)
+- [Basics of Menus](Basics-of-Menus)
+- [Basics of Menu Items](Basics-of-Menu-Items)
 
 ---
 
