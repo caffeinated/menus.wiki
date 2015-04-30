@@ -19,7 +19,6 @@
 - [Filter](Filter)
 - [Icons](Icons)
 - [Meta Data](Meta Data)
-- [Routing](Routing)
 - [Sort By](Sort By)
 
 ---
