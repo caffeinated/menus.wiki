@@ -33,5 +33,5 @@ Once this is done, you can access your icon in a few different ways.
 **Calling the icon only:**
 
 ```php
-{!! $item->data->icon !!}
+{!! $item->icon !!}
 ```
