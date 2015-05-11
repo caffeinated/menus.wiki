@@ -84,6 +84,17 @@ Menu::get('example')->last();
 $menu->last();
 ```
 
+Get All Active Items
+--------------------
+
+```php
+Menu::get('example')->active();
+
+// or
+
+$menu->active();
+```
+
 Routing
 =======
 Caffeinated Menus gives you various ways to link to your resources from your menus. Let's go over each method below.
