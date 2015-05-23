@@ -6,7 +6,7 @@ You can *append* or *prepend* HTML or plain-text to each item's title after it i
 
 $menu->add('Users', 'admin/users')
     ->prepend('<span class="glyphicon glyphicon-user"></span>')
-    ->append('<b classs="caret"></b>');
+    ->append('<b class="caret"></b>');
 
 ...
 ```
