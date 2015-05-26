@@ -179,6 +179,6 @@ You may also assign menu items to a variable when adding them, and reference the
 ```php
 Menu::make('example', function($menu) {
     $profile = $menu->add('プロフィール', '#');
-    $profile->add('プロファイル編集', 'profile/edit');
+        $profile->add('プロファイル編集', 'profile/edit');
 });
 ```
