@@ -173,3 +173,12 @@ Menu::make('example', function($menu) {
         $menu->espresso->add('Latte', '/espresso/latte');
 });
 ```
+
+You may also assign menu items to a variable when adding them, and reference them that way. This makes it possible to add sub-items to items in other languages.
+
+```php
+Menu::make('example', function($menu) {
+    $profile = $menu->add('プロフィール', '#');
+    $profile->add('プロファイル編集', 'profile/edit');
+});
+```
