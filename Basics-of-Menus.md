@@ -12,41 +12,8 @@ Menu::make('example', function($menu) {
 
 The above will create a new "example" menu collection, and register a new global view composer by the name of `$menu_example` that you may call within your view files to render your menu.
 
-Some of you may ask where the best place to house the code to create your menu collections. A service provider would be the ideal place, but you may opt to simply create your menus within your routes file as well if you're developing a very small application.
+---
 
-Here's a service provider stub to get you started. Just remember to register it within your applications app config file.
+Some of you may ask were the best place to house the code to create your menu collections. A middleware would be the ideal place, but you may opt to simply create your menus within your routes file as well if you're developing a very small application.
 
-**MenuServiceProvider.php**
-```php
-<?php
-namespace App\Providers;
-
-use Menu;
-use Illuminate\Support\ServiceProvider;
-
-class MenuServiceProvider extends ServiceProvider
-{
-	/**
-	 * Bootstrap your menu collections.
-	 *
-	 * @return void
-	 */
-	public function boot()
-	{
-		Menu::make('example', function($menu) {
-			// 
-		});
-	}
-
-	/**
-	 * Register any application services.
-	 *
-	 * @return void
-	 */
-	public function register()
-	{
-		// 
-	}
-
-}
-```
+~~Here's a middleware stub to get you started. Just remember to register it within your applications app config file.~~
