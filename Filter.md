@@ -12,6 +12,6 @@ Menu::make('example', function($menu) {
     $menu->add('About', '/about')->data('permissions', ['view_about_page']);
     $menu->add('Admin', '/admin')->data('permissions', ['access_admin']);
 })->filter(function($item) {
-    return (Auth::user()->can($item->data('permissions')) ?: false);
+    return Auth::check() && Auth::user()->canAtLeast($item->data('permissions')) ?: false;
 });
 ```
