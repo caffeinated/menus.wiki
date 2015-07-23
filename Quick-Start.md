@@ -1,42 +1,36 @@
-Getting started is simple. By convention, it's best to create a new MenuServiceProvider to create your menus for your application. Below you will find a basic class to get your started with the basic functionality:
+Getting started is simple. To quickly get started, you can create your menu within a middleware. Below you will find a sample middleware that you may use as a starting point.
 
-> **Note:** Don't forget to register this new service provider from within your `config/app.php` file.
+> **Note:** Don't forget to register this new middleware from within your `app/Http/Kernel.php` file.
 
 ```php
 <?php
-namespace App\Providers;
 
+namespace App\Http\Middleware
+
+use Closure;
 use Menu;
-use Illuminate\Support\ServiceProvider;
 
-class MenuServiceProvider extends ServiceProvider
+class MenuMiddleware
 {
     /**
-     * Boot the service provider.
+     * Run the request filter.
      *
-     * @return void
+     * @param  \Illuminate\Http\Request  $request
+     * @param  \Closure                  $next
+     * @return mixed
      */
-    public function boot()
+    public function handle($request, Closure $next)
     {
         Menu::make('example', function($menu) {
             $menu->add('Home', '/');
-            $menu->add('Blog', 'blog');
-            $menu->add('About', 'about');
-            $menu->add('Contact', 'contact');
+            $menu->add('About', '/about');
+            $menu->add('Blog', '/blog');
+            $menu->add('Contact Me', '/contact-me');
         });
-    }
 
-    /**
-     * Register the service provider.
-     *
-     * @return void
-     */
-    public function register()
-    {
-        // 
+        return $next($request);
     }
 }
-
 ```
 
 > **Note:** Simply replace `example` with whatever you wish to call your menu.
