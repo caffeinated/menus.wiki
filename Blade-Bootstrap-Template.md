@@ -37,7 +37,7 @@ Recommended save to `views/partials/menu`.
 @foreach($items as $item)
     <li @if($item->hasChildren())class ="dropdown"@endif>
         @if($item->link) <a @if($item->hasChildren()) class="dropdown-toggle" data-toggle="dropdown" @endif href="{{ $item->url() }}">
-            {{ $item->title }}
+            {!! $item->title !!}
             @if($item->hasChildren()) <b class="caret"></b> @endif
         </a>
         @else
