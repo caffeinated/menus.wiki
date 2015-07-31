@@ -5,7 +5,7 @@ Getting started is simple. To quickly get started, you can create your menu with
 ```php
 <?php
 
-namespace App\Http\Middleware
+namespace App\Http\Middleware;
 
 use Closure;
 use Menu;
