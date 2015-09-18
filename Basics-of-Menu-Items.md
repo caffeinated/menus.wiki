@@ -133,6 +133,17 @@ $menu->add('Blog', array('route' => 'blog.page'));
 ...
 ```
 
+If your need to pass parameters to the route
+Simply pass an array to the route parameter, like so:
+
+```php
+...
+
+$menu->add('Blog', array('route' => array('blog.page', 'id' => 56)));
+
+...
+```
+
 Controller Actions
 ------------------
 You may also link directly to controller actions in a similar manner as named routes:
