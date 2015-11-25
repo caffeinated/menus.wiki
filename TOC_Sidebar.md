@@ -25,4 +25,5 @@
 
 ##### Examples
 - [Blade Bootstrap Template](Blade-Bootstrap-Template)
+- [Blade Semantic UI Template](Blade-Semantic-UI-Template)
 - [Twig Bootstrap Template](Twig-Bootstrap-Template)
