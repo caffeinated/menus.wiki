@@ -20,14 +20,6 @@ When a menu item is added, it'll automatically be assigned both a `slug` and `ID
 | Blog       | `blog`     |
 | Contact Me | `contactMe`|
 
-> **Note:** If you have a menu item where the title consists of all capital letters, the item slug will consist of the first letter being lower-case. This is due to the slug being auto-generated through a camel case helper method.
->
-> | Item Title | Item Slug |
-> |------------|-----------|
-> | SEO        | `sEO`     |
-> | FBI        | `fBI`     |
-> | MOBA       | `mOBA`    |
-
 Referencing Menu Items
 ======================
 Let's look at how we can reference our menu items below! These methods can be used both within the context of `Menu::make()` as well as outside via `Menu::get()`.
