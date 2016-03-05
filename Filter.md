@@ -7,7 +7,7 @@ Define a callback closure, pass through your menu items, perform your filtering,
 Here's a simple example using the Caffeinated Shinobi package to check if the user has the correct permissions to access the given links (it's a silly example, but just roll with it):
 
 ```php
-Menu::make('example', function($menu) {
+Menu::make('example', function(Builder $menu) {
     $menu->add('Home', '/')->data('permissions', ['view_home_page']);
     $menu->add('About', '/about')->data('permissions', ['view_about_page']);
     $menu->add('Admin', '/admin')->data('permissions', ['access_admin']);
