@@ -9,6 +9,7 @@ namespace App\Http\Middleware;
 
 use Closure;
 use Menu;
+use Caffeinated\Menus\Builder;
 
 class MenuMiddleware
 {
@@ -21,7 +22,7 @@ class MenuMiddleware
      */
     public function handle($request, Closure $next)
     {
-        Menu::make('example', function($menu) {
+        Menu::make('example', function(Builder $menu) {
             $menu->add('Home', '/');
             $menu->add('About', '/about');
             $menu->add('Blog', '/blog');
