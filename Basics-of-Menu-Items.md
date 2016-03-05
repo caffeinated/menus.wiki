@@ -3,7 +3,7 @@ Adding Items to Menus
 Add menu items through the `add()` method:
 
 ```php
-Menu::make('example', function($menu) {
+Menu::make('example', function(Builder $menu) {
     $menu->add('Home', '/');
     $menu->add('About', '/about');
     $menu->add('Blog', '/blog');
@@ -120,7 +120,7 @@ If you make use of the named routes functionality of Laravel, why not do the sam
 ```php
 ...
 
-$menu->add('Blog', array('route' => 'blog.page'));
+$menu->add('Blog', ['route' => 'blog.page']);
 
 ...
 ```
@@ -131,7 +131,7 @@ Simply pass an array to the route parameter, like so:
 ```php
 ...
 
-$menu->add('Blog', array('route' => array('blog.page', 'id' => 56)));
+$menu->add('Blog', ['route' => ['blog.page', 'id' => 56]]);
 
 ...
 ```
@@ -143,7 +143,7 @@ You may also link directly to controller actions in a similar manner as named ro
 ```php
 ...
 
-$menu->add('Blog', array('action' => 'BlogController@index'));
+$menu->add('Blog', ['action' => 'BlogController@index']);
 
 ...
 ```
@@ -155,10 +155,10 @@ If you need to pass along additional parameters to either the named routes or co
 ...
 
 // Named Route
-$menu->add('Blog', array('route' => array('blog.page', 'slug' => 'lorem-ipsum-dolor')));
+$menu->add('Blog', ['route' => ['blog.page', 'slug' => 'lorem-ipsum-dolor']]);
 
 // Controller Action
-$menu->add('Blog', array('action' => array('BlogController@index', 'slug' => 'lorem-ipsum-dolor')));
+$menu->add('Blog', ['action' => ['BlogController@index', 'slug' => 'lorem-ipsum-dolor']]);
 
 ...
 ```
@@ -168,7 +168,7 @@ Sub-Items
 Menu items can have as many child items as you need, and it's super simple to do.
 
 ```php
-Menu::make('example', function($menu) {
+Menu::make('example', function(Builder $menu) {
     $menu->add('Espresso', '/espresso');
         $menu->espresso->add('Americano', '/espresso/americano');
         $menu->espresso->add('Breve', '/espresso/breve');
@@ -180,7 +180,7 @@ Menu::make('example', function($menu) {
 You may also assign menu items to a variable when adding them, and reference them that way. This makes it possible to add sub-items to items in other languages.
 
 ```php
-Menu::make('example', function($menu) {
+Menu::make('example', function(Builder $menu) {
     $profile = $menu->add('プロフィール', '#');
         $profile->add('プロファイル編集', 'profile/edit');
 });
