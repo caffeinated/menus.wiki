@@ -5,7 +5,7 @@ Attaching attributes to your menu items is simple. You are able to define as man
 ### Pass attributes through the `add()` method
 
 ```php
-Menu::make('Example', function($menu) {
+Menu::make('Example', function(Builder $menu) {
     $menu->add('Link One', ['url' => 'link-one', 'class' => 'my-super-class', 'id' => 'link-one']);
     $menu->add('Link Two', ['url' => 'link-two', 'class' => 'my-super-class', 'id' => 'link-two']);
 });
@@ -19,7 +19,7 @@ You may also make use of the `attribute()` method to assign attributes rather th
 #### Pass as an array
 
 ```php
-Menu::make('Example', function($menu) {
+Menu::make('Example', function(Builder $menu) {
     $menu->add('Link One', 'link-one')->attribute(['class' => 'my-super-class', 'id' => 'link-one']);
     $menu->add('Link Two', 'link-two')->attribute(['class' => 'my-super-class', 'id' => 'link-two']);
 });
@@ -28,7 +28,7 @@ Menu::make('Example', function($menu) {
 #### Pass individually
 
 ```php
-Menu::make('Example', function($menu) {
+Menu::make('Example', function(Builder $menu) {
     $menu->add('Link One', 'link-one')
         ->attribute('class', 'my-super-class')
         ->attribute('id', 'link-one');
