@@ -17,11 +17,11 @@ You have a couple ways to assigning meta data to your menu items; key-value pair
 ...
 
 $menu->add('Dashboard', 'admin')
-    ->data(array(
+    ->data([
         'order' => 0,
         'permission' => 'view_admin_dashboard',
         'lorem' => 'ipsum'
-    ));
+    ]);
 
 ...
 ```
