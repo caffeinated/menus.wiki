@@ -56,3 +56,22 @@ Recommended save to `views/partials/menu`.
     @endif
 @endforeach
 ```
+
+To include the dynamic menu into the navigation menu as a drop down list:
+
+```php
+ <ul class="nav navbar-nav">
+             <li class="dropdown">
+                 <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button"
+                    aria-expanded="false">Menu<span class="caret"></span></a>
+             <ul class="dropdown-menu">
+                 @include('partials.menu.items', ['items'=> $menu_example->roots()])
+             </ul>
+             </li>
+             </ul>
+```
+
+
+
+
+
