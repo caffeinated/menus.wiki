@@ -1,4 +1,4 @@
-The following view files will get you started with a basic [Semantic UI Menu](http://semantic-ui.com/collections/menu.html) using the Blade template engine.
+The following view files will get you started with a basic [Semantic UI Menu](http://semantic-ui.com/collections/menu.html#size) using the Blade template engine.
 
 ---
 
