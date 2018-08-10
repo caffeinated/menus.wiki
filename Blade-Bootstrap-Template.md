@@ -57,6 +57,29 @@ Recommended save to `views/partials/menu`.
 @endforeach
 ```
 
+For Bootstrap 4+ :
+
+```php
+@foreach($items as $item)
+    <li class ="nav-item @if($item->hasChildren()) dropdown @endif @if($item->isActive()) active @endif">
+       <a class="nav-link @if($item->hasChildren()) dropdown-toggle @endif"  @if($item->link) href="{{ $item->url() }}" @endif
+       @if($item->hasChildren()) id="dropdown-{{$loop->index}}" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" @endif >
+            {!! $item->title !!}
+            @if($item->hasChildren()) <b class="caret"></b> @endif
+        </a>
+        @if($item->hasChildren())
+            <div class="dropdown-menu" aria-labelledby="dropdown-{{$loop->index}}">
+                @foreach($item->children() as $child)
+                    <a class="dropdown-item" href="{{ $child->url() }}">{{ $child->title }}</a>
+                    @if($child->divider)
+                        <div class="dropdown-divider"></div>
+                    @endif
+                @endforeach
+            </div>            
+        @endif
+    </li>
+@endforeach
+````
 To include the dynamic menu into the navigation menu as a drop down list:
 
 ```php
