@@ -18,7 +18,7 @@
 - [Filter](Filter)
 - [Icons](Icons)
 - [Meta Data](Meta-Data)
-- [Sort](Sort-By)
+- [Sorting](Sorting)
 
 ---
 
