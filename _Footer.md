@@ -1,1 +1,1 @@
-footer
+Best Temporary Email - https://1secmail.ru
