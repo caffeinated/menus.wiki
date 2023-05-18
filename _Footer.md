@@ -1,1 +1,1 @@
-✉ Best Temporary Email - https://1secmail.ru ✉
+🔴 Best Temporary Email - https://1secmail.ru 🔴
